@@ -20,7 +20,7 @@ langs = {"fr", "ru", "cn", "de", "es", "it", "pt", "ja", "pl"}
 
 session = requests.Session()
 session.headers.update({
-    "User-Agent": "VisualClusterProject-Scraper/0.1 https://github.com/BolaxaTheAlmighty"
+    "User-Agent": "25pedrocruz@gmail.com"
 })
 
 ## Testing Robot txt
@@ -216,7 +216,7 @@ def scrollable_action():
         print(f"Page {page}: {len(batch)} items")
         page += 1
     
-    return df
+    #return df
 
 scrollable_action()
 
